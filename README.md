@@ -2,6 +2,8 @@
 
 # Vocal Warmups
 
+### [▶ Open Vocal Warmups](https://markovsdima.github.io/vocal-warmups/)
+
 Practice singing with guided exercises and live pitch feedback.
 Hear the target notes and see how your voice follows them.
 
